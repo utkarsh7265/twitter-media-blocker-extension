@@ -1,6 +1,6 @@
 # twitter-media-blocker-extension
 
-![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/lefnkfngfacicegokkakkbflpbklnipk?style=for-the-badge&logo=googlechrome&logoColor=white&label=Users&color=4285F4)
+![Chrome Web Store Users](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Flefnkfngfacicegokkakkbflpbklnipk%3Fhl%3Den&search=%3E%28%5B%5Cd.%2CKM%5D%2B%29%3C%2Fspan%3E%3Cspan%5B%5E%3E%5D*%3Eusers%3F%3C&replace=%241&style=for-the-badge&logo=googlechrome&logoColor=white&label=Users&color=4285F4)
 ![Chrome Web Store Version](https://img.shields.io/chrome-web-store/v/lefnkfngfacicegokkakkbflpbklnipk?style=for-the-badge&logo=googlechrome&logoColor=white&label=Version&color=34A853)
 
 A simple browser extension that hides images and videos on Twitter (X) so you can scroll without distractions.  

@@ -2,10 +2,10 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['node_modules/', 'test-results/', 'playwright-report/'] },
+  { ignores: ['node_modules/', 'test-results/', 'playwright-report/', 'site/kit/'] },
   js.configs.recommended,
   {
-    files: ['*.js'],
+    files: ['*.js', 'site/*.js'],
     languageOptions: { sourceType: 'script', globals: { ...globals.browser, ...globals.webextensions } },
     rules: {
       // content.js deliberately swallows errors from X's DOM changing under it

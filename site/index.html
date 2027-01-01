@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Twitter Media Blocker. X without the pictures</title>
+    <meta
+      name="description"
+      content="A free Chrome extension that hides or blurs images and videos on X (Twitter), so you can read what people wrote."
+    />
+    <meta name="theme-color" content="#d9e4e8" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Twitter Media Blocker. X without the pictures" />
+    <meta
+      property="og:description"
+      content="A free Chrome extension that hides or blurs images and videos on X (Twitter), so you can read what people wrote."
+    />
+    <!-- og:image must be a full https address once the page has one -->
+    <meta property="og:image" content="img/share.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="img/icon.png" />
+    <link rel="preload" as="font" type="font/woff2" href="fonts/archivo.woff2" crossorigin />
+    <link rel="preload" as="image" href="img/driveway.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="kit/living.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#questions">Skip to the questions</a>
+
+    <main data-living>
+      <header class="bar">
+        <a class="name" href="#top" data-keep
+          ><img src="img/icon.png" alt="" width="128" height="128" /><span
+            >Twitter Media Blocker</span
+          ></a
+        >
+      </header>
+      <nav class="jump">
+        <a class="q" href="#questions">Questions</a>
+        <a
+          class="cta small"
+          href="https://chromewebstore.google.com/detail/twitter-media-blocker/lefnkfngfacicegokkakkbflpbklnipk"
+          >Add to Chrome</a
+        >
+      </nav>
+      <div data-cards="#cards"></div>
+
+      <!-- 1. The sentence -->
+      <section class="hook" id="top" data-track data-sky="#d9e4e8" style="--screens: 1.6">
+        <div data-pin>
+          <div class="hook-text">
+            <h1 class="loud">
+              <span>There was a</span> <span>good sentence</span> <span>above that</span>
+              <span>video.</span>
+            </h1>
+            <p class="plain">
+              Twitter Media Blocker hides the images and videos on X, so you can read what people
+              wrote.
+            </p>
+            <div class="act">
+              <a
+                class="cta"
+                href="https://chromewebstore.google.com/detail/twitter-media-blocker/lefnkfngfacicegokkakkbflpbklnipk"
+                >Add to Chrome</a
+              >
+              <p class="note" role="status">Free and open source. For Chrome on a computer.</p>
+            </div>
+          </div>
+          <article class="post lead">
+            <div class="who">
+              <i class="av" style="--n: 0"></i><b>Ruth Adeyemi</b><span>2h</span
+              ><em>Example post</em>
+            </div>
+            <p class="say" data-breathe>
+              <span>My grandmother labels</span> <span>leftovers by mood. Tonight's</span>
+              <span>is "regret, with rice".</span>
+            </p>
+            <div
+              class="video"
+              data-driveway
+              data-clean="img/clean.webp"
+              data-dirty="img/dirty.webp"
+            >
+              <img
+                src="img/driveway.webp"
+                width="720"
+                height="900"
+                alt="A paused video of a man pressure-washing a driveway"
+                fetchpriority="high"
+              /><i class="seek"><b></b></i>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2, 3, 4. One reply, the driveway, gone -->
+      <section
+        class="story"
+        id="story"
+        data-track
+        data-sky="0 #d9e4e8, .17 #d9e4e8, .2 #f3a48c, .58 #ff4f2b, .599 #ff4f2b, .6 #10161a, 1 #10161a"
+        style="--screens: 6"
+      >
+        <div data-pin>
+          <div class="fill mirror" data-beat="0 .19" data-fade>
+            <h2 class="loud">You opened X to read one reply.</h2>
+            <article class="post reply">
+              <div class="who">
+                <i class="av" style="--n: 2"></i><b>Priya N.</b><span>41m</span>
+              </div>
+              <p class="say">Which mood is the soup?</p>
+            </article>
+            <img class="poke" src="img/driveway2.webp" width="780" height="520" alt="" />
+          </div>
+
+          <div class="fill wall" data-beat=".19 1">
+            <i class="fill" data-form="pile"></i>
+            <div class="col">
+              <article class="post">
+                <div class="who">
+                  <i class="av" style="--n: 1"></i><b>Tomasz W.</b><span>3h</span>
+                </div>
+                <p class="say">
+                  The baby has learned to whisper. She has nothing to say, but she wants it kept
+                  between us.
+                </p>
+                <img
+                  class="pic"
+                  src="img/concert.webp"
+                  width="780"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                />
+              </article>
+              <article class="post ruth">
+                <div class="who">
+                  <i class="av" style="--n: 0"></i><b>Ruth Adeyemi</b><span>2h</span>
+                </div>
+                <p class="say">
+                  <mark
+                    >My grandmother labels leftovers by mood. Tonight's is "regret, with
+                    rice".</mark
+                  >
+                </p>
+                <img
+                  class="pic"
+                  src="img/driveway2.webp"
+                  width="780"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                />
+              </article>
+              <article class="post">
+                <div class="who"><i class="av" style="--n: 5"></i><b>Hanne</b><span>5h</span></div>
+                <p class="say">I said "no worries" and then I had nine.</p>
+              </article>
+            </div>
+            <div class="col">
+              <article class="post">
+                <div class="who">
+                  <i class="av" style="--n: 2"></i><b>Priya N.</b><span>6h</span>
+                </div>
+                <p class="say">
+                  My dentist asked if I floss and we both looked out of the window for a bit.
+                </p>
+                <img
+                  class="pic"
+                  src="img/pizza.webp"
+                  width="780"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                />
+              </article>
+              <article class="post">
+                <div class="who">
+                  <i class="av" style="--n: 4"></i><b>Colin Marsh</b><span>7h</span>
+                </div>
+                <p class="say">Bought a book about procrastination in 2019. No spoilers.</p>
+                <img
+                  class="pic"
+                  src="img/chart.webp"
+                  width="780"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                />
+              </article>
+              <article class="post">
+                <div class="who">
+                  <i class="av" style="--n: 3"></i><b>Marisol</b><span>8h</span>
+                </div>
+                <p class="say">The gulls here know which days are bin days. I do not.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="fill centre" data-beat=".19 .6">
+            <h2 class="loud" data-keep>Now a man is pressure-washing his driveway.</h2>
+            <p class="plain" data-keep>You don't know him. You've watched it twice.</p>
+          </div>
+          <div class="fill centre" data-beat=".6 1">
+            <h2 class="quiet" data-keep data-act="rise" style="--wait: 0.55s">
+              Nobody left. Only the pictures did.
+            </h2>
+            <p class="plain" data-keep data-act="rise" style="--wait: 1s">
+              Alt+M hides every image and video on X. Press it again and they come back.
+            </p>
+          </div>
+          <div class="fill keyrow" data-beat=".24 1">
+            <button class="key" id="key" data-keep type="button">
+              <kbd>Alt</kbd><i>+</i><kbd>M</kbd><span id="keylabel">Hide the pictures</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Some pictures are worth it -->
+      <section
+        class="day"
+        data-track
+        data-sky="0 #10161a, .2 #10161a, 1 #2b4450"
+        style="--screens: 4.8"
+      >
+        <div data-pin>
+          <ol class="steps">
+            <li data-step data-look=".p1" data-zoom="1.5" data-tap=".p1 .media">
+              <h3 class="quiet">Curious? Hover.</h3>
+              <p>Blur mode keeps every picture out of focus until your pointer is on it.</p>
+            </li>
+            <li data-step data-look=".p2" data-zoom="1.5" data-tap=".p2 .media">
+              <h3 class="quiet">Worth a look? Click.</h3>
+              <p>Click to reveal shows that one picture. The others stay hidden.</p>
+            </li>
+            <li data-step data-look=".xt">
+              <h3 class="quiet">Faces can stay.</h3>
+              <p>Keep avatars leaves profile pictures on, so you can tell who's talking.</p>
+            </li>
+            <li data-step data-look=".xt">
+              <h3 class="quiet">The sidebar can go.</h3>
+              <p>
+                Hide trending clears the trends and the follow suggestions. Another switch hides
+                link previews and leaves polls alone.
+              </p>
+            </li>
+          </ol>
+          <div class="frame" data-demo data-size="1100 720" aria-hidden="true" inert>
+            <div data-ui></div>
+          </div>
+          <p class="note example">Example posts. The people are invented.</p>
+        </div>
+      </section>
+
+      <!-- 6. Your turn -->
+      <section class="try" id="try" data-sky="#eef1ee">
+        <div class="try-head">
+          <h2 class="quiet">Seven switches. Go on.</h2>
+          <div>
+            <p class="plain">
+              This is a working copy with example posts. On X, the switches take effect without a
+              reload.
+            </p>
+            <p class="plain" id="hint" role="status">These work. Try one.</p>
+          </div>
+        </div>
+        <div class="xt-wrap">
+          <div class="xt" id="live">
+            <div class="feed">
+              <article class="p p1">
+                <i class="av" style="--n: 3"></i>
+                <div>
+                  <div class="who"><b>Marisol</b><span>1h</span></div>
+                  <p>The ferry was late, so forty strangers agreed on a cloud.</p>
+                  <button
+                    type="button"
+                    class="media im"
+                    aria-label="Picture: a cloud shaped like a duck, over the sea"
+                  >
+                    <img src="img/cloud.webp" width="780" height="520" alt="" loading="lazy" />
+                  </button>
+                </div>
+              </article>
+              <article class="p p2">
+                <i class="av" style="--n: 1"></i>
+                <div>
+                  <div class="who"><b>Tomasz W.</b><span>4h</span></div>
+                  <p>He comes at nine. I've stopped calling it a break-in.</p>
+                  <button
+                    type="button"
+                    class="media vd"
+                    aria-label="Video: a raccoon looking over the edge of a bin at night"
+                  >
+                    <img src="img/raccoon.webp" width="780" height="520" alt="" loading="lazy" />
+                  </button>
+                </div>
+              </article>
+              <article class="p p3">
+                <i class="av" style="--n: 5"></i>
+                <div>
+                  <div class="who"><b>Hanne</b><span>5h</span></div>
+                  <p>Read this on the bus and missed the bus.</p>
+                  <div class="card">
+                    <i class="im thumb"></i>
+                    <div><span>example.com</span><b>Who paints the stripes on lighthouses</b></div>
+                  </div>
+                </div>
+              </article>
+              <article class="p p4">
+                <i class="av" style="--n: 4"></i>
+                <div>
+                  <div class="who"><b>Colin Marsh</b><span>7h</span></div>
+                  <p>Settle this for my family. Is soup a drink?</p>
+                  <div class="poll">
+                    <span style="--w: 38%">Yes</span><span style="--w: 62%">Leave, Colin</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="rest">
+              <div class="side">
+                <div class="search">Search</div>
+                <div class="box trend">
+                  <b>What's happening</b>
+                  <p><span>Trending</span>Driveways</p>
+                  <p><span>Trending</span>Man says thing</p>
+                  <p><span>Trending</span>It's the soup again</p>
+                </div>
+                <div class="box trend">
+                  <b>Who to follow</b>
+                  <p class="f"><i class="av" style="--n: 2"></i>Priya N.</p>
+                  <p class="f"><i class="av" style="--n: 0"></i>Ruth Adeyemi</p>
+                </div>
+              </div>
+              <div class="pop" role="group" aria-label="Twitter Media Blocker switches">
+                <b class="t">Twitter Media Blocker</b>
+                <span class="l">Media</span>
+                <label data-k="hi"
+                  ><span>Block images</span><input type="checkbox" role="switch" checked /><i></i
+                ></label>
+                <label data-k="hv"
+                  ><span>Block videos</span><input type="checkbox" role="switch" checked /><i></i
+                ></label>
+                <label data-k="ka"
+                  ><span>Keep avatars</span><input type="checkbox" role="switch" /><i></i
+                ></label>
+                <hr />
+                <span class="l">Options</span>
+                <label data-k="blur"
+                  ><span>Blur mode</span><input type="checkbox" role="switch" /><i></i
+                ></label>
+                <label data-k="cr"
+                  ><span>Click to reveal</span><input type="checkbox" role="switch" /><i></i
+                ></label>
+                <label data-k="hc"
+                  ><span>Hide link cards</span><input type="checkbox" role="switch" /><i></i
+                ></label>
+                <label data-k="tr"
+                  ><span>Hide trending</span><input type="checkbox" role="switch" /><i></i
+                ></label>
+                <small><kbd>Alt+M</kbd> to quick toggle</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Questions -->
+      <section class="qs" id="questions" data-sky="#eef1ee">
+        <h2 class="quiet">Before you add it.</h2>
+        <div>
+          <details open>
+            <summary>What does it cost?</summary>
+            <p>Nothing. The code is on GitHub under the MIT licence.</p>
+          </details>
+          <details>
+            <summary>Does it collect anything?</summary>
+            <p>
+              No. It has no server and no tracking. Your switch settings are saved in Chrome, and
+              Chrome may sync them between your own devices.
+            </p>
+          </details>
+          <details>
+            <summary>Why does it need access to X?</summary>
+            <p>To hide things on the page. It runs on x.com and twitter.com and nowhere else.</p>
+          </details>
+          <details>
+            <summary>Do the gaps close up?</summary>
+            <p>No. A hidden picture leaves an empty space, so the page doesn't jump around.</p>
+          </details>
+          <details>
+            <summary>Will it save data?</summary>
+            <p>Don't count on it. Images are hidden after the page loads them.</p>
+          </details>
+          <details>
+            <summary>Does it work on my phone?</summary>
+            <p>Not in the X app, and Chrome on phones doesn't run extensions.</p>
+          </details>
+          <details>
+            <summary>What about Firefox?</summary>
+            <p>
+              Not in the add-on store yet. You can load it by hand in Firefox 140 or later, and it
+              goes away when Firefox restarts.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. The sentence again -->
+      <section class="close" id="join" data-track data-sky="#e2ff3b" style="--screens: 1.4">
+        <div data-pin>
+          <h2>Oh. That is a good sentence.</h2>
+          <blockquote>
+            <p class="say" data-breathe="2">
+              <span>My grandmother</span> <span>labels leftovers <span>by mood.</span></span>
+              <span>Tonight's is</span> <span>"regret, <span>with rice".</span></span>
+            </p>
+            <footer>Ruth Adeyemi, who is invented</footer>
+          </blockquote>
+          <div class="act">
+            <p class="plain">There are more where that came from.</p>
+            <a
+              class="cta"
+              href="https://chromewebstore.google.com/detail/twitter-media-blocker/lefnkfngfacicegokkakkbflpbklnipk"
+              >Add to Chrome</a
+            >
+            <p class="note" role="status">Free. Remove it whenever you like.</p>
+          </div>
+          <footer class="foot">
+            <a href="https://github.com/utkarsh7265/twitter-media-blocker-extension"
+              >Code on GitHub</a
+            ><a href="https://github.com/utkarsh7265/twitter-media-blocker-extension/issues"
+              >Report a problem</a
+            ><a
+              href="https://github.com/utkarsh7265/twitter-media-blocker-extension/blob/main/LICENSE"
+              >MIT licence</a
+            ><span>Independent project. Not made by X Corp.</span>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script type="application/json" id="cards">
+      {
+        "images": [
+          "img/driveway2.webp",
+          "img/raccoon.webp",
+          "img/wait.webp",
+          "img/chart.webp",
+          "img/shot.webp",
+          "img/concert.webp",
+          "img/pizza.webp",
+          "img/breaking.webp",
+          "img/sunset.webp",
+          "img/meme.webp"
+        ],
+        "count": 72,
+        "phoneCount": 34,
+        "size": 250,
+        "phoneSize": 170,
+        "ratio": 0.667,
+        "radius": 0.06,
+        "shadow": 0.3,
+        "gloss": 0.12,
+        "cell": [440, 0]
+      }
+    </script>
+    <script src="kit/living.js"></script>
+    <script src="page.js"></script>
+  </body>
+</html>

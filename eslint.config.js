@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['node_modules/', 'test-results/', 'playwright-report/', 'site/kit/'] },
+  { ignores: ['node_modules/', 'test-results/', 'playwright-report/'] },
   js.configs.recommended,
   {
     files: ['*.js', 'site/*.js'],

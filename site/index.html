@@ -21,15 +21,14 @@
     <link rel="icon" href="img/icon.png" />
     <link rel="preload" as="font" type="font/woff2" href="fonts/archivo.woff2" crossorigin />
     <link rel="preload" as="image" href="img/driveway.webp" fetchpriority="high" />
-    <link rel="stylesheet" href="kit/living.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <a class="skip" href="#questions">Skip to the questions</a>
 
-    <main data-living>
+    <main>
       <header class="bar">
-        <a class="name" href="#top" data-keep
+        <a class="name" href="#top"
           ><img src="img/icon.png" alt="" width="128" height="128" /><span
             >Twitter Media Blocker</span
           ></a
@@ -43,11 +42,10 @@
           >Add to Chrome</a
         >
       </nav>
-      <div data-cards="#cards"></div>
 
       <!-- 1. The sentence -->
-      <section class="hook" id="top" data-track data-sky="#d9e4e8" style="--screens: 1.6">
-        <div data-pin>
+      <section class="hook scene" id="top" style="--screens: 1.6">
+        <div class="pin">
           <div class="hook-text">
             <h1 class="loud">
               <span>There was a</span> <span>good sentence</span> <span>above that</span>
@@ -71,16 +69,11 @@
               <i class="av" style="--n: 0"></i><b>Ruth Adeyemi</b><span>2h</span
               ><em>Example post</em>
             </div>
-            <p class="say" data-breathe>
+            <p class="say breathe">
               <span>My grandmother labels</span> <span>leftovers by mood. Tonight's</span>
               <span>is "regret, with rice".</span>
             </p>
-            <div
-              class="video"
-              data-driveway
-              data-clean="img/clean.webp"
-              data-dirty="img/dirty.webp"
-            >
+            <div class="video" data-clean="img/clean.webp" data-dirty="img/dirty.webp">
               <img
                 src="img/driveway.webp"
                 width="720"
@@ -94,15 +87,9 @@
       </section>
 
       <!-- 2, 3, 4. One reply, the driveway, gone -->
-      <section
-        class="story"
-        id="story"
-        data-track
-        data-sky="0 #d9e4e8, .17 #d9e4e8, .2 #f3a48c, .58 #ff4f2b, .599 #ff4f2b, .6 #10161a, 1 #10161a"
-        style="--screens: 6"
-      >
-        <div data-pin>
-          <div class="fill mirror" data-beat="0 .19" data-fade>
+      <section class="story scene" id="story" style="--screens: 6">
+        <div class="pin">
+          <div class="fill mirror" data-at="0 .19">
             <h2 class="loud">You opened X to read one reply.</h2>
             <article class="post reply">
               <div class="who">
@@ -113,8 +100,8 @@
             <img class="poke" src="img/driveway2.webp" width="780" height="520" alt="" />
           </div>
 
-          <div class="fill wall" data-beat=".19 1">
-            <i class="fill" data-form="pile"></i>
+          <div class="fill wall" data-at=".19 1">
+            <canvas class="fill pile" aria-hidden="true"></canvas>
             <div class="col">
               <article class="post">
                 <div class="who">
@@ -197,20 +184,18 @@
             </div>
           </div>
 
-          <div class="fill centre" data-beat=".19 .6">
-            <h2 class="loud" data-keep>Now a man is pressure-washing his driveway.</h2>
-            <p class="plain" data-keep>You don't know him. You've watched it twice.</p>
+          <div class="fill centre" data-at=".19 .6">
+            <h2 class="loud">Now a man is pressure-washing his driveway.</h2>
+            <p class="plain">You don't know him. You've watched it twice.</p>
           </div>
-          <div class="fill centre" data-beat=".6 1">
-            <h2 class="quiet" data-keep data-act="rise" style="--wait: 0.55s">
-              Nobody left. Only the pictures did.
-            </h2>
-            <p class="plain" data-keep data-act="rise" style="--wait: 1s">
+          <div class="fill centre" data-at=".6 1">
+            <h2 class="quiet rise" style="--wait: 0.55s">Nobody left. Only the pictures did.</h2>
+            <p class="plain rise" style="--wait: 1s">
               Alt+M hides every image and video on X. Press it again and they come back.
             </p>
           </div>
-          <div class="fill keyrow" data-beat=".24 1">
-            <button class="key" id="key" data-keep type="button">
+          <div class="fill keyrow" data-at=".24 1">
+            <button class="key" id="key" type="button">
               <kbd>Alt</kbd><i>+</i><kbd>M</kbd><span id="keylabel">Hide the pictures</span>
             </button>
           </div>
@@ -218,27 +203,22 @@
       </section>
 
       <!-- 5. Some pictures are worth it -->
-      <section
-        class="day"
-        data-track
-        data-sky="0 #10161a, .2 #10161a, 1 #2b4450"
-        style="--screens: 4.8"
-      >
-        <div data-pin>
+      <section class="day scene" style="--screens: 4.8">
+        <div class="pin">
           <ol class="steps">
-            <li data-step data-look=".p1" data-zoom="1.5" data-tap=".p1 .media">
+            <li>
               <h3 class="quiet">Curious? Hover.</h3>
               <p>Blur mode keeps every picture out of focus until your pointer is on it.</p>
             </li>
-            <li data-step data-look=".p2" data-zoom="1.5" data-tap=".p2 .media">
+            <li>
               <h3 class="quiet">Worth a look? Click.</h3>
               <p>Click to reveal shows that one picture. The others stay hidden.</p>
             </li>
-            <li data-step data-look=".xt">
+            <li>
               <h3 class="quiet">Faces can stay.</h3>
               <p>Keep avatars leaves profile pictures on, so you can tell who's talking.</p>
             </li>
-            <li data-step data-look=".xt">
+            <li>
               <h3 class="quiet">The sidebar can go.</h3>
               <p>
                 Hide trending clears the trends and the follow suggestions. Another switch hides
@@ -246,15 +226,15 @@
               </p>
             </li>
           </ol>
-          <div class="frame" data-demo data-size="1100 720" aria-hidden="true" inert>
-            <div data-ui></div>
+          <div class="frame" aria-hidden="true" inert>
+            <div class="ui"></div>
           </div>
           <p class="note example">Example posts. The people are invented.</p>
         </div>
       </section>
 
       <!-- 6. Your turn -->
-      <section class="try" id="try" data-sky="#eef1ee">
+      <section class="try" id="try">
         <div class="try-head">
           <h2 class="quiet">Seven switches. Go on.</h2>
           <div>
@@ -367,7 +347,7 @@
       </section>
 
       <!-- 7. Questions -->
-      <section class="qs" id="questions" data-sky="#eef1ee">
+      <section class="qs" id="questions">
         <h2 class="quiet">Before you add it.</h2>
         <div>
           <details open>
@@ -408,11 +388,11 @@
       </section>
 
       <!-- 8. The sentence again -->
-      <section class="close" id="join" data-track data-sky="#e2ff3b" style="--screens: 1.4">
-        <div data-pin>
+      <section class="close scene" id="join" style="--screens: 1.4">
+        <div class="pin">
           <h2>Oh. That is a good sentence.</h2>
           <blockquote>
-            <p class="say" data-breathe="2">
+            <p class="say breathe">
               <span>My grandmother</span> <span>labels leftovers <span>by mood.</span></span>
               <span>Tonight's is</span> <span>"regret, <span>with rice".</span></span>
             </p>
@@ -440,33 +420,6 @@
         </div>
       </section>
     </main>
-
-    <script type="application/json" id="cards">
-      {
-        "images": [
-          "img/driveway2.webp",
-          "img/raccoon.webp",
-          "img/wait.webp",
-          "img/chart.webp",
-          "img/shot.webp",
-          "img/concert.webp",
-          "img/pizza.webp",
-          "img/breaking.webp",
-          "img/sunset.webp",
-          "img/meme.webp"
-        ],
-        "count": 72,
-        "phoneCount": 34,
-        "size": 250,
-        "phoneSize": 170,
-        "ratio": 0.667,
-        "radius": 0.06,
-        "shadow": 0.3,
-        "gloss": 0.12,
-        "cell": [440, 0]
-      }
-    </script>
-    <script src="kit/living.js"></script>
     <script src="page.js"></script>
   </body>
 </html>
